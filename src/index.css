@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  text-rendering: geometricPrecision;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070b10;
+  color: #e5e7eb;
+}
+
+#root {
+  min-height: 100%;
+}
+
+/* Crisp default focus without clashing with Tailwind */
+:focus-visible {
+  outline: 2px solid rgba(16, 185, 129, 0.9);
+  outline-offset: 2px;
+}
+
+/* Swiper hero bullets to match design */
+.hero-swiper .swiper-pagination {
+  position: static;
+  margin-top: 2.5rem;
+}
+
+.hero-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: rgba(148, 163, 184, 0.6);
+  opacity: 1;
+  margin: 0 4px !important;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+  background-color: #10b981;
+}
